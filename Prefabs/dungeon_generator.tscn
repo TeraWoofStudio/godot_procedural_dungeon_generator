@@ -1,0 +1,86 @@
+[gd_scene load_steps=18 format=3 uid="uid://c1b631xfjedvm"]
+
+[ext_resource type="Script" uid="uid://yxic7ifaj50r" path="res://dungeon_generator.gd" id="1_7s401"]
+[ext_resource type="Texture2D" uid="uid://bth5x8nq8pex4" path="res://Assets/Dungeon.png" id="2_78yob"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jiysb"]
+atlas = ExtResource("2_78yob")
+region = Rect2(608, 768, 240, 145)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qegtt"]
+atlas = ExtResource("2_78yob")
+region = Rect2(32, 32, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ktjf"]
+atlas = ExtResource("2_78yob")
+region = Rect2(608, 32, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvi6w"]
+atlas = ExtResource("2_78yob")
+region = Rect2(320, 768, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3upid"]
+atlas = ExtResource("2_78yob")
+region = Rect2(32, 767, 240, 145)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ovejj"]
+atlas = ExtResource("2_78yob")
+region = Rect2(320, 32, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_64w74"]
+atlas = ExtResource("2_78yob")
+region = Rect2(608, 592, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7174r"]
+atlas = ExtResource("2_78yob")
+region = Rect2(320, 592, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dlofw"]
+atlas = ExtResource("2_78yob")
+region = Rect2(32, 592, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cn6pi"]
+atlas = ExtResource("2_78yob")
+region = Rect2(608, 209, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q47lj"]
+atlas = ExtResource("2_78yob")
+region = Rect2(320, 208, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kjg42"]
+atlas = ExtResource("2_78yob")
+region = Rect2(32, 208, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0ox4"]
+atlas = ExtResource("2_78yob")
+region = Rect2(608, 401, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aclrg"]
+atlas = ExtResource("2_78yob")
+region = Rect2(320, 400, 240, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kr3r6"]
+atlas = ExtResource("2_78yob")
+region = Rect2(32, 400, 240, 144)
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_7s401")
+u = SubResource("AtlasTexture_jiysb")
+d = SubResource("AtlasTexture_qegtt")
+l = SubResource("AtlasTexture_7ktjf")
+r = SubResource("AtlasTexture_uvi6w")
+ud = SubResource("AtlasTexture_3upid")
+lr = SubResource("AtlasTexture_ovejj")
+ul = SubResource("AtlasTexture_64w74")
+ulr = SubResource("AtlasTexture_7174r")
+ur = SubResource("AtlasTexture_dlofw")
+dl = SubResource("AtlasTexture_cn6pi")
+dlr = SubResource("AtlasTexture_q47lj")
+dr = SubResource("AtlasTexture_kjg42")
+udl = SubResource("AtlasTexture_k0ox4")
+udlr = SubResource("AtlasTexture_aclrg")
+udr = SubResource("AtlasTexture_kr3r6")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(577, 326)
+scale = Vector2(0.001, 0.05)

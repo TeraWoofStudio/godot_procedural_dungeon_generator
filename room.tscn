@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://d1qvwcd1173t1"]
+
+[ext_resource type="Script" uid="uid://0oykn708pbqn" path="res://room.gd" id="1_88gup"]
+
+[node name="Room" type="Node2D"]
+script = ExtResource("1_88gup")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
